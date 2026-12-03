@@ -109,7 +109,7 @@ export function TradePanel({ market }: { market: PredictionMarketSummary }) {
           />
         </div>
 
-        <div className="space-y-1 rounded-md border border-pulse-border bg-pulse-bg p-3 text-sm">
+        <div className="space-y-1 rounded-xl border border-pulse-border bg-pulse-bg/80 p-4 text-sm">
           <Row label="Est. fee (2%)" value={formatUsd(preview.feeUsdc)} />
           <Row label="Depth" value={depthBandLabel(preview.depthBand)} />
           <Row label="Mid" value={formatPct(preview.mid)} />

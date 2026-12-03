@@ -60,9 +60,13 @@ export function ProfileCard() {
 
 function Stat({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-md border border-pulse-border bg-pulse-bg p-3">
-      <div className="text-xs text-pulse-muted">{label}</div>
-      <div className="mt-1 font-mono text-sm text-pulse-fg">{value}</div>
+    <div className="rounded-xl border border-pulse-border bg-pulse-bg/80 p-3.5">
+      <div className="text-[11px] font-semibold uppercase tracking-[0.12em] text-pulse-muted">
+        {label}
+      </div>
+      <div className="mt-1.5 font-mono text-sm font-medium text-pulse-fg">
+        {value}
+      </div>
     </div>
   );
 }

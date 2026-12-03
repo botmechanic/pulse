@@ -59,7 +59,7 @@ export function MarketMathCard({
           />
         </div>
 
-        <div className="rounded-md border border-pulse-border bg-pulse-bg p-3 text-sm text-pulse-muted">
+        <div className="rounded-xl border border-pulse-border bg-pulse-bg/80 p-4 text-sm text-pulse-muted">
           <p>
             <span className="text-pulse-fg">{depthBandLabel(math.depthBand)}.</span>{" "}
             Price impact is driven by how far the trade moves reserves along the
@@ -79,11 +79,13 @@ export function MarketMathCard({
 
 function Stat({ label, value }: { label: string; value: string }) {
   return (
-    <div className="rounded-md border border-pulse-border bg-pulse-bg p-3">
-      <div className="text-[11px] uppercase tracking-wide text-pulse-muted">
+    <div className="rounded-xl border border-pulse-border bg-pulse-bg/80 p-3.5">
+      <div className="text-[11px] font-semibold uppercase tracking-[0.12em] text-pulse-muted">
         {label}
       </div>
-      <div className="mt-1 font-mono text-sm text-pulse-fg">{value}</div>
+      <div className="mt-1.5 font-mono text-sm font-medium text-pulse-fg">
+        {value}
+      </div>
     </div>
   );
 }

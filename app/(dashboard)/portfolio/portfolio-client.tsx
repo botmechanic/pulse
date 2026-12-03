@@ -12,8 +12,8 @@ export function PortfolioClient() {
   return (
     <div className="mx-auto max-w-6xl space-y-6">
       <div>
-        <h1 className="font-display text-2xl tracking-tight">Portfolio</h1>
-        <p className="mt-1 text-sm text-pulse-muted">
+        <h1 className="font-display text-4xl tracking-tight">Portfolio</h1>
+        <p className="mt-2 text-sm leading-relaxed text-pulse-muted">
           Open perps (read-only) and suggested prediction hedges
         </p>
       </div>

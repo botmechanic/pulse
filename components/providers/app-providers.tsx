@@ -12,12 +12,12 @@ export function AppProviders({ children }: { children: ReactNode }) {
       <SolanaWalletProvider>
         {children}
         <Toaster
-          theme="dark"
+          theme="light"
           position="bottom-right"
           toastOptions={{
             classNames: {
               toast:
-                "bg-pulse-panel border border-pulse-border text-pulse-fg shadow-lg",
+                "bg-pulse-panel border border-pulse-border text-pulse-fg shadow-pulse rounded-2xl",
             },
           }}
         />

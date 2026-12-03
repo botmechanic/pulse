@@ -1,22 +1,23 @@
 import type { Metadata } from "next";
-import { IBM_Plex_Mono, Outfit, Source_Sans_3 } from "next/font/google";
+import { JetBrains_Mono, Manrope, Newsreader } from "next/font/google";
 import { AppProviders } from "@/components/providers/app-providers";
 import { AskAiDrawer } from "@/components/ai/ask-ai-drawer";
 import "./globals.css";
 
-const display = Outfit({
+const display = Newsreader({
   variable: "--font-display",
   subsets: ["latin"],
-  weight: ["500", "600", "700"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
 });
 
-const body = Source_Sans_3({
+const body = Manrope({
   variable: "--font-body",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
 });
 
-const mono = IBM_Plex_Mono({
+const mono = JetBrains_Mono({
   variable: "--font-mono",
   subsets: ["latin"],
   weight: ["400", "500"],
@@ -34,7 +35,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       lang="en"
       className={`${display.variable} ${body.variable} ${mono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col font-sans">
+      <body className="flex min-h-full flex-col font-sans text-pulse-fg">
         <AppProviders>
           {children}
           <AskAiDrawer />

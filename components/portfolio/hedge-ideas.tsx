@@ -23,7 +23,7 @@ export function HedgeIdeas() {
         {DEMO_HEDGE_IDEAS.map((idea) => (
           <div
             key={idea.id}
-            className="rounded-md border border-pulse-border p-4"
+            className="rounded-xl border border-pulse-border bg-pulse-bg/40 p-4"
           >
             <div className="mb-2 flex flex-wrap gap-2">
               <Badge>{idea.relatedPerp}</Badge>

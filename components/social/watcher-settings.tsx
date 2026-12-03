@@ -93,7 +93,7 @@ export function WatcherSettings() {
             <Label htmlFor="schedule">Schedule</Label>
             <select
               id="schedule"
-              className="flex h-10 w-full rounded-md border border-pulse-border bg-pulse-bg px-3 text-sm text-pulse-fg"
+              className="flex h-11 w-full rounded-xl border border-pulse-border bg-pulse-panel px-3.5 text-sm text-pulse-fg shadow-sm"
               value={watcher.schedule}
               onChange={(e) =>
                 setWatcher({
@@ -139,7 +139,7 @@ export function WatcherSettings() {
           </CardDescription>
         </CardHeader>
         <CardContent>
-          <div className="rounded-md border border-pulse-border bg-pulse-bg p-4">
+          <div className="rounded-xl border border-pulse-border bg-pulse-bg/80 p-4">
             <div className="mb-2 text-sm font-semibold text-pulse-fg">
               {EXAMPLE_DIGEST.title}
             </div>

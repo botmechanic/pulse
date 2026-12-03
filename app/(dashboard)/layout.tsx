@@ -13,7 +13,7 @@ export default function DashboardLayout({
         <div className="sticky top-0 h-screen">
           <Suspense
             fallback={
-              <aside className="h-full w-56 border-r border-pulse-border bg-pulse-panel/80" />
+              <aside className="h-full w-60 border-r border-pulse-border bg-pulse-panel" />
             }
           >
             <Sidebar />
@@ -21,7 +21,9 @@ export default function DashboardLayout({
         </div>
       </div>
       <div className="flex min-w-0 flex-1 flex-col">
-        <main className="flex-1 px-4 py-6 pb-24 md:px-8 md:pb-8">{children}</main>
+        <main className="flex-1 px-5 py-8 pb-28 md:px-10 md:pb-10">
+          {children}
+        </main>
         <Suspense fallback={null}>
           <MobileNav />
         </Suspense>

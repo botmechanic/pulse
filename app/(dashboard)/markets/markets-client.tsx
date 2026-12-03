@@ -12,12 +12,12 @@ export function MarketsClient() {
   const perps = usePhoenixMarkets();
 
   return (
-    <div className="mx-auto max-w-6xl space-y-6">
+    <div className="mx-auto max-w-6xl space-y-8">
       <div>
-        <h1 className="font-display text-2xl tracking-tight text-pulse-fg">
+        <h1 className="font-display text-4xl tracking-tight text-pulse-fg">
           Markets
         </h1>
-        <p className="mt-1 text-sm text-pulse-muted">
+        <p className="mt-2 max-w-xl text-sm leading-relaxed text-pulse-muted">
           Prediction markets via pm-AMM · perpetuals via Phoenix Trade
         </p>
       </div>

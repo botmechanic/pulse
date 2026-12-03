@@ -15,7 +15,7 @@ const ITEMS = [
 export function MobileNav() {
   const pathname = usePathname();
   return (
-    <nav className="fixed inset-x-0 bottom-0 z-40 flex border-t border-pulse-border bg-pulse-panel/95 backdrop-blur md:hidden">
+    <nav className="fixed inset-x-3 bottom-3 z-40 flex rounded-2xl border border-pulse-border bg-pulse-panel/95 shadow-pulse backdrop-blur md:hidden">
       {ITEMS.map(({ href, label, icon: Icon }) => {
         const active = pathname.startsWith(href);
         return (
@@ -23,11 +23,11 @@ export function MobileNav() {
             key={href}
             href={href}
             className={cn(
-              "flex flex-1 flex-col items-center gap-1 py-2 text-[10px]",
+              "flex flex-1 flex-col items-center gap-1 py-3 text-[10px] font-semibold tracking-tight",
               active ? "text-pulse-accent" : "text-pulse-muted",
             )}
           >
-            <Icon className="h-4 w-4" />
+            <Icon className="h-4 w-4" strokeWidth={1.75} />
             {label}
           </Link>
         );

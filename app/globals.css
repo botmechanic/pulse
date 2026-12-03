@@ -1,19 +1,21 @@
 @import "tailwindcss";
 
 :root {
-  /* Pulse trading terminal tokens — charcoal + teal, not purple-default. */
-  --pulse-bg: #070b10;
-  --pulse-panel: #0e151d;
-  --pulse-panel-hover: #15202b;
-  --pulse-border: #1e2a36;
-  --pulse-fg: #e8eef4;
-  --pulse-muted: #8b9aab;
-  --pulse-accent: #2ec4b6;
-  --pulse-up: #3dd68c;
-  --pulse-down: #f07178;
-  --pulse-ink: #041016;
+  /* Institutional neobank palette — cool paper, deep ink, restrained teal. */
+  --pulse-bg: #f2f4f7;
+  --pulse-panel: #ffffff;
+  --pulse-panel-hover: #f7f8fa;
+  --pulse-border: #e4e9ef;
+  --pulse-fg: #0b1220;
+  --pulse-muted: #667584;
+  --pulse-accent: #0f766e;
+  --pulse-accent-soft: #e6f5f3;
+  --pulse-up: #047857;
+  --pulse-down: #be123c;
+  --pulse-ink: #ffffff;
   --background: var(--pulse-bg);
   --foreground: var(--pulse-fg);
+  --pulse-shadow: 0 1px 2px rgba(11, 18, 32, 0.04), 0 8px 24px rgba(11, 18, 32, 0.04);
 }
 
 @theme inline {
@@ -26,42 +28,72 @@
   --color-pulse-fg: var(--pulse-fg);
   --color-pulse-muted: var(--pulse-muted);
   --color-pulse-accent: var(--pulse-accent);
+  --color-pulse-accent-soft: var(--pulse-accent-soft);
   --color-pulse-up: var(--pulse-up);
   --color-pulse-down: var(--pulse-down);
   --color-pulse-ink: var(--pulse-ink);
   --font-sans: var(--font-body);
   --font-mono: var(--font-mono);
   --font-display: var(--font-display);
+  --shadow-pulse: var(--pulse-shadow);
 }
 
 html {
-  color-scheme: dark;
+  color-scheme: light;
 }
 
 body {
   background:
-    radial-gradient(1200px 600px at 10% -10%, rgba(46, 196, 182, 0.08), transparent 55%),
-    radial-gradient(900px 500px at 90% 0%, rgba(61, 214, 140, 0.05), transparent 50%),
-    linear-gradient(180deg, #0a1017 0%, var(--pulse-bg) 40%, #05080c 100%);
+    radial-gradient(900px 480px at 12% -8%, rgba(15, 118, 110, 0.09), transparent 55%),
+    radial-gradient(700px 420px at 92% 0%, rgba(11, 18, 32, 0.05), transparent 50%),
+    linear-gradient(180deg, #f7f8fa 0%, var(--pulse-bg) 42%, #eef1f5 100%);
   color: var(--pulse-fg);
   font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  font-feature-settings: "ss01" on, "cv11" on;
+  letter-spacing: -0.011em;
   min-height: 100%;
+  -webkit-font-smoothing: antialiased;
 }
 
 .font-display {
-  font-family: var(--font-display), var(--font-body), sans-serif;
+  font-family: var(--font-display), var(--font-body), serif;
+  letter-spacing: -0.03em;
+  font-weight: 500;
 }
 
-/* Wallet adapter button resets to match Pulse */
+.font-mono,
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Soft panel utility used by tables / interactive surfaces */
+.pulse-surface {
+  background: var(--pulse-panel);
+  border: 1px solid var(--pulse-border);
+  border-radius: 1rem;
+  box-shadow: var(--pulse-shadow);
+}
+
+/* Wallet adapter — neobank chrome */
 .wallet-adapter-button {
   font-family: inherit !important;
+  letter-spacing: -0.01em !important;
 }
 
 .wallet-adapter-modal-wrapper {
-  background: rgba(0, 0, 0, 0.7) !important;
+  background: rgba(11, 18, 32, 0.4) !important;
+  backdrop-filter: blur(8px);
 }
 
 .wallet-adapter-modal {
   background: var(--pulse-panel) !important;
   border: 1px solid var(--pulse-border) !important;
+  border-radius: 1rem !important;
+  color: var(--pulse-fg) !important;
+  box-shadow: var(--pulse-shadow) !important;
+}
+
+.wallet-adapter-modal-title,
+.wallet-adapter-modal-list .wallet-adapter-button {
+  color: var(--pulse-fg) !important;
 }

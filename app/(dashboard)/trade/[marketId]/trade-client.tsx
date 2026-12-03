@@ -43,8 +43,8 @@ export function TradeClient({
 
   if (!market) {
     return (
-      <div className="mx-auto max-w-6xl rounded-lg border border-dashed border-pulse-border px-6 py-16 text-center">
-        <p className="font-display text-lg">Market not found</p>
+      <div className="mx-auto max-w-6xl rounded-2xl border border-dashed border-pulse-border bg-pulse-panel/60 px-6 py-16 text-center">
+        <p className="font-display text-2xl">Market not found</p>
         <p className="mt-2 text-sm text-pulse-muted">
           Check the PDA / demo id, or create a new market on the Markets page.
         </p>
@@ -61,7 +61,7 @@ export function TradeClient({
             <Badge variant="secondary">#{market.marketId}</Badge>
             {market.resolved && <Badge variant="down">Resolved</Badge>}
           </div>
-          <h1 className="max-w-2xl font-display text-2xl tracking-tight text-pulse-fg">
+          <h1 className="max-w-2xl font-display text-3xl tracking-tight text-pulse-fg md:text-4xl">
             {market.name}
           </h1>
           <p className="mt-2 text-sm text-pulse-muted">

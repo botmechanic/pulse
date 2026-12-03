@@ -82,8 +82,8 @@ function Panel({
     <div
       className={
         accent
-          ? "rounded-md border border-dashed border-pulse-border p-4"
-          : "rounded-md border border-pulse-border bg-pulse-bg p-4"
+          ? "rounded-xl border border-dashed border-pulse-border p-4"
+          : "rounded-xl border border-pulse-border bg-pulse-bg/80 p-4"
       }
     >
       <Badge variant="outline" className="mb-2">

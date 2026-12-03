@@ -40,7 +40,7 @@ export function Leaderboard() {
         {DEMO_LEADERBOARD.map((entry) => (
           <div
             key={entry.wallet}
-            className="flex flex-col gap-3 rounded-md border border-pulse-border p-3 sm:flex-row sm:items-center sm:justify-between"
+            className="flex flex-col gap-3 rounded-xl border border-pulse-border bg-pulse-bg/40 p-4 sm:flex-row sm:items-center sm:justify-between"
           >
             <div>
               <div className="flex items-center gap-2">

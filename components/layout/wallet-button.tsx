@@ -7,7 +7,7 @@ export function WalletButton({ className }: { className?: string }) {
   return (
     <WalletMultiButton
       className={cn(
-        "!h-10 !rounded-md !bg-pulse-accent !px-4 !text-sm !font-medium !text-pulse-ink hover:!bg-pulse-accent/90",
+        "!h-10 !rounded-full !bg-pulse-fg !px-5 !text-sm !font-semibold !tracking-tight !text-pulse-ink hover:!bg-pulse-fg/90",
         className,
       )}
     />

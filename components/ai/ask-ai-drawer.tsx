@@ -56,7 +56,7 @@ export function AskAiDrawer() {
           {loading ? "Thinking…" : "Ask"}
         </Button>
         {reply && (
-          <p className="rounded-md border border-pulse-border bg-pulse-bg p-3 text-sm text-pulse-muted">
+          <p className="rounded-xl border border-pulse-border bg-pulse-bg/80 p-4 text-sm leading-relaxed text-pulse-muted">
             {reply}
           </p>
         )}
