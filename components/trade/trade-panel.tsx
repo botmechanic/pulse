@@ -19,6 +19,7 @@ import {
   useRawMarket,
   useSwap,
 } from "@/hooks/use-prediction-markets";
+import { depthBandLabel } from "@/lib/pm-amm-math";
 import { previewBuy } from "@/lib/pm-amm-quote";
 import type { PredictionMarketSummary, PredictionSide } from "@/lib/types";
 import { formatPct, formatUsd } from "@/lib/utils";
@@ -110,11 +111,13 @@ export function TradePanel({ market }: { market: PredictionMarketSummary }) {
 
         <div className="space-y-1 rounded-md border border-pulse-border bg-pulse-bg p-3 text-sm">
           <Row label="Est. fee (2%)" value={formatUsd(preview.feeUsdc)} />
+          <Row label="Depth" value={depthBandLabel(preview.depthBand)} />
+          <Row label="Mid" value={formatPct(preview.mid)} />
+          <Row label="After" value={formatPct(preview.priceAfter)} />
           <Row
             label="Price impact"
             value={`${(preview.priceImpact * 10_000).toFixed(0)} bps`}
           />
-          <Row label="Mid" value={formatPct(preview.mid)} />
           <Row label="Est. out" value={preview.outHuman.toFixed(4)} />
           <Row label="Max payout" value={formatUsd(preview.outHuman)} />
           <Row

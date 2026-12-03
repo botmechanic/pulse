@@ -6,8 +6,12 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { RelativeTime } from "@/components/ui/relative-time";
 import { TradePanel } from "@/components/trade/trade-panel";
 import { SideBySideView } from "@/components/trade/side-by-side";
+import { MarketMathCard } from "@/components/markets/market-math-card";
 import { MarketSummaryCard } from "@/components/ai/market-summary-card";
-import { usePredictionMarket } from "@/hooks/use-prediction-markets";
+import {
+  usePredictionMarket,
+  useRawMarket,
+} from "@/hooks/use-prediction-markets";
 import { usePhoenixMarkets } from "@/hooks/use-phoenix-markets";
 import { findRelatedPerp } from "@/lib/phoenix";
 import { formatPct } from "@/lib/utils";
@@ -20,6 +24,7 @@ export function TradeClient({
   const { marketId: rawId } = use(params);
   const marketId = decodeURIComponent(rawId);
   const { data: market, isLoading } = usePredictionMarket(marketId);
+  const raw = useRawMarket(marketId);
   const { data: perps } = usePhoenixMarkets();
 
   const related = useMemo(() => {
@@ -69,6 +74,7 @@ export function TradeClient({
       <div className="grid gap-4 lg:grid-cols-[1fr_340px]">
         <div className="space-y-4">
           <SideBySideView prediction={market} perp={related} />
+          <MarketMathCard market={market} account={raw.data} />
           <MarketSummaryCard market={market} />
         </div>
         <TradePanel market={market} />

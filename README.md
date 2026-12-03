@@ -80,8 +80,10 @@ docs/         PRD
 | `lib/pm-amm.ts` | `createReadOnlyClient`, `fetchAllMarkets(443)`, mapping via `marketState` + `decodeName` |
 | `lib/pm-amm-signing.ts` | `fromProvider` client, `createMarket`, `swap`, liquidity / claim / resolve |
 | `lib/pm-amm-helpers.ts` | Official hackathon helpers: `quoteSwap`, `minOutput`, `marketState` |
+| `lib/pm-amm-math.ts` | \(L_{\text{eff}}\), \(V(P)\), depth band, expected daily LVR |
 | `lib/pm-amm-quote.ts` | UI previews (helpers for live, `@pm-amm/sdk/math` for demo) |
 | `hooks/use-prediction-markets.ts` | `usePredictionMarkets`, `useRawMarket`, `useCreateMarket`, `useSwap` |
+| `docs/pm-amm-math.md` | Binary pm-AMM math reference (Paradigm 2024) |
 
 Amounts: most `send.*` use **human USDC**; `swap` / `redeemPair` use **raw micro-units**.
 
