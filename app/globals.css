@@ -1,26 +1,67 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Pulse trading terminal tokens — charcoal + teal, not purple-default. */
+  --pulse-bg: #070b10;
+  --pulse-panel: #0e151d;
+  --pulse-panel-hover: #15202b;
+  --pulse-border: #1e2a36;
+  --pulse-fg: #e8eef4;
+  --pulse-muted: #8b9aab;
+  --pulse-accent: #2ec4b6;
+  --pulse-up: #3dd68c;
+  --pulse-down: #f07178;
+  --pulse-ink: #041016;
+  --background: var(--pulse-bg);
+  --foreground: var(--pulse-fg);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-pulse-bg: var(--pulse-bg);
+  --color-pulse-panel: var(--pulse-panel);
+  --color-pulse-panel-hover: var(--pulse-panel-hover);
+  --color-pulse-border: var(--pulse-border);
+  --color-pulse-fg: var(--pulse-fg);
+  --color-pulse-muted: var(--pulse-muted);
+  --color-pulse-accent: var(--pulse-accent);
+  --color-pulse-up: var(--pulse-up);
+  --color-pulse-down: var(--pulse-down);
+  --color-pulse-ink: var(--pulse-ink);
+  --font-sans: var(--font-body);
+  --font-mono: var(--font-mono);
+  --font-display: var(--font-display);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  color-scheme: dark;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(46, 196, 182, 0.08), transparent 55%),
+    radial-gradient(900px 500px at 90% 0%, rgba(61, 214, 140, 0.05), transparent 50%),
+    linear-gradient(180deg, #0a1017 0%, var(--pulse-bg) 40%, #05080c 100%);
+  color: var(--pulse-fg);
+  font-family: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  min-height: 100%;
+}
+
+.font-display {
+  font-family: var(--font-display), var(--font-body), sans-serif;
+}
+
+/* Wallet adapter button resets to match Pulse */
+.wallet-adapter-button {
+  font-family: inherit !important;
+}
+
+.wallet-adapter-modal-wrapper {
+  background: rgba(0, 0, 0, 0.7) !important;
+}
+
+.wallet-adapter-modal {
+  background: var(--pulse-panel) !important;
+  border: 1px solid var(--pulse-border) !important;
 }
