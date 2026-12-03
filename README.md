@@ -2,7 +2,7 @@
 
 Social trading terminal for **Solana perpetuals** (Phoenix Trade) and **prediction markets** (PREDICT [pm-AMM](https://predict-pm-amm.dev/)). Built for the Solana Perps & Prediction Markets Hackathon (Dec 2–8, 2026).
 
-> PRD: `docs/Pulse_PRD_v1.2.docx`
+> PRD: `docs/Pulse_PRD_v1.2.docx` · Roadmap: `docs/HACKATHON_ROADMAP.md`
 
 ## What ships in this scaffold
 
